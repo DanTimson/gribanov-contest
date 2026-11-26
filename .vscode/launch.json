@@ -1,0 +1,31 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug G",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/${config:C_Cpp.default.cppStandard}/debug/G",
+            "cwd": "${workspaceFolder}",
+            "args": [],
+            "externalConsole": false,
+            "stopAtEntry": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "preLaunchTask": "Build debug G"
+        },
+        {
+            "name": "Debug H",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/${config:C_Cpp.default.cppStandard}/debug/H",
+            "cwd": "${workspaceFolder}",
+            "args": [],
+            "externalConsole": false,
+            "stopAtEntry": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "preLaunchTask": "Build debug H"
+        }
+    ]
+}

@@ -1,0 +1,91 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build solutions",
+            "type": "process",
+            "command": "make",
+            "args": [
+                "STD=${config:C_Cpp.default.cppStandard}",
+                "all"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": "$gcc",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Check solutions",
+            "type": "process",
+            "command": "make",
+            "args": [
+                "STD=${config:C_Cpp.default.cppStandard}",
+                "check"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": "$gcc",
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Run sample G",
+            "type": "process",
+            "command": "make",
+            "args": [
+                "STD=${config:C_Cpp.default.cppStandard}",
+                "sample-G"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": "$gcc"
+        },
+        {
+            "label": "Build debug G",
+            "type": "process",
+            "command": "make",
+            "args": [
+                "STD=${config:C_Cpp.default.cppStandard}",
+                "build/${config:C_Cpp.default.cppStandard}/debug/G"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": "$gcc"
+        },
+        {
+            "label": "Run sample H",
+            "type": "process",
+            "command": "make",
+            "args": [
+                "STD=${config:C_Cpp.default.cppStandard}",
+                "sample-H"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": "$gcc"
+        },
+        {
+            "label": "Build debug H",
+            "type": "process",
+            "command": "make",
+            "args": [
+                "STD=${config:C_Cpp.default.cppStandard}",
+                "build/${config:C_Cpp.default.cppStandard}/debug/H"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": "$gcc"
+        }
+    ]
+}
